@@ -6,3 +6,6 @@ Lern-Web-App für heimische Arten mit Schwerpunkt Süddeutschland. Ziel: etwa 50
 
 ## Standards
 Modulare Daten, echte lizenzierte und geprüfte Fotos, freie Kapitelwahl, verständliche Fachsprache, wissenschaftliche Namen, keine Verzehrfreigabe, keine Werbung oder Registrierung. Responsive PWA als Ziel. Fortschritt lokal speichern.
+
+## Aktualisierung 0.2
+Quiz als zentrale Funktion vorgezogen: Merkmalsquiz, lokale Statistik, Fehlerwiederholung. Gehölzerweiterung und lizenzierte Bilder folgen.
